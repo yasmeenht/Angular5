@@ -1,0 +1,13 @@
+:host {
+  display: block;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+}
+
+nav a {
+  margin-right: 12px;
+}
+
+header {
+  margin-bottom: 20px;
+}

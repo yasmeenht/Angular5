@@ -1,0 +1,15 @@
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+article {
+  width: 180px;
+  border: 1px solid #ccc;
+  padding: 12px;
+}
+
+button {
+  margin-left: 8px;
+}

@@ -1,0 +1,20 @@
+<h1>ElectroShop</h1>
+
+<aside aria-label="ElectroShop overview">
+  <strong>ELECTROSHOP OVERVIEW</strong>
+  <div>{{ total }} Total Products | {{ available }} Available Products</div>
+</aside>
+
+<section>
+  <h2>Featured Products</h2>
+  <ul>
+    @for (product of featuredProducts; track product.id) {
+      <li>
+        {{ product.name }} - {{ product.price | currency }}
+        <a [routerLink]="['/products', product.id]">View Details</a>
+      </li>
+    } @empty {
+      <li>No featured products.</li>
+    }
+  </ul>
+</section>
